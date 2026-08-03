@@ -1,0 +1,64 @@
+input:
+  references: references.fasta
+  reads_dir: reads
+  samples: samples.tsv
+
+output:
+  directory: results
+  prefix: Heracleum_ITS
+
+kmer:
+  k: 27
+  canonical: true
+  sampling: overlapping
+  min_total_count: 10
+  min_count_in_any_sample: 2
+  min_samples_present: 2
+  filter_logic: all
+
+quality:
+  enabled: false
+  min_base_quality: 20
+  phred_offset: 33
+
+compute:
+  threads: 4
+
+pca:
+  enabled: true
+  n_components: 5
+  plots:
+    - "1_2"
+    - "3_4"
+    - "1_2_3"
+  color_by: species
+  shape_by: source
+  label_samples: true
+  point_size: 50
+  font_size: 7
+
+lda:
+  enabled: true
+  k_min: 1
+  k_max: 10
+  selected_k: 4
+  runs: 20
+  base_seed: 42
+  max_iter: 100
+  learning_method: batch
+  top_kmers: 30
+  stability_threshold: 0.90
+  plot_k:
+    - 3
+    - 9
+  order_by_k: 3
+
+plots:
+  formats:
+    - png
+    - svg
+  dpi: 300
+
+sensitivity:
+  run_without_edge_only: false
+

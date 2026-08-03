@@ -1,0 +1,6 @@
+sample_id	path	species	source	technology
+He1	reads/He1.fasta	H. sphondylium	amplicon	Illumina
+He2	reads/He2_R1.fastq.gz	H. sphondylium	SRA	Illumina
+He2	reads/He2_R2.fastq.gz	H. sphondylium	SRA	Illumina
+Hm1	reads/Hm1.fastq.gz	H. mantegazzianum	SRA	ONT
+

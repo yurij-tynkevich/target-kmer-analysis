@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "target-kmer-analysis"
+version = "0.1.0"
+description = "Reference-targeted k-mer matrices, Hellinger PCA, and consensus LDA for repeat-family profiling"
+authors = [
+  { name = "Yurij Tynkevich" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "PyYAML>=6.0",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "seaborn>=0.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/yurij-tynkevich/target-kmer-analysis"
+Repository = "https://github.com/yurij-tynkevich/target-kmer-analysis"
+Issues = "https://github.com/yurij-tynkevich/target-kmer-analysis/issues"
+DOI = "https://doi.org/"
+
+[project.scripts]
+target-kmer-analysis = "target_kmer_analysis.cli:main"
+target-kmer = "target_kmer_analysis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+target_kmer_analysis = ["default_config.yaml"]
+

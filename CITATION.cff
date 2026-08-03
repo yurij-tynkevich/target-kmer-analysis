@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "target kmer analysis"
+type: software
+version: 0.1.0
+date-released: 2026-08-03
+authors:
+  - family-names: "Tynkevich"
+    given-names: "Yurij"
+    orcid: "https://orcid.org/0000-0002-0222-8098"
+license: MIT
+repository-code: "https://github.com/yurij-tynkevich/target-kmer-analysis"
+
+doi: "___"
+
+url: "___"
+
+keywords:
+  - k-mer
+  - target sequence
+  - repeat sequence
+  - principal coordinate analysis
+  - latent dirichlet allocation
+  - genetic admixture
