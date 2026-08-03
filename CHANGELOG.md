@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 - Unreleased
+## 0.1.0 - 2026-08-03
 
 - Added reference-targeted canonical k-mer counting for FASTA/FASTQ, including
   gzip-compressed inputs.
