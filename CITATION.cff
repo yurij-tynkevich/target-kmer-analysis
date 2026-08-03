@@ -11,9 +11,9 @@ authors:
 license: MIT
 repository-code: "https://github.com/yurij-tynkevich/target-kmer-analysis"
 
-doi: "___"
+doi: "10.5281/zenodo.21779575"
 
-url: "___"
+url: "https://doi.org/10.5281/zenodo.21779575"
 
 keywords:
   - k-mer

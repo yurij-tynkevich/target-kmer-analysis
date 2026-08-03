@@ -6,6 +6,12 @@ latent Dirichlet allocation (LDA). It was designed for polymorphic repeat
 families such as ITS1-2 35S rDNA and the 5S rDNA intergenic spacer, but the
 reference FASTA may contain any nucleotide family appropriate to the study.
 
+[![GitHub release](https://img.shields.io/github/v/release/yurij-tynkevich/target-kmer-analysis?display_name=tag)](https://github.com/yurij-tynkevich/target-kmer-analysis/releases/latest)
+[![License: MIT](https://img.shields.io/github/license/yurij-tynkevich/target-kmer-analysis)](https://github.com/yurij-tynkevich/target-kmer-analysis/blob/main/LICENSE)
+[![DOI](https://zenodo.org/badge/1313027608.svg)](https://doi.org/10.5281/zenodo.21625426)
+
+
+
 ## Main features
 
 - preserves observed integer counts in `raw_counts.tsv`;
@@ -113,7 +119,7 @@ tab-separated `samples.tsv`:
 ```text
 sample_id  path                    species             source
 He1        reads/He1.fasta         H. sphondylium      amplicon
-He2        reads/E389.fastq.gz   H. sphondylium      SRA
+E389       reads/E389.fastq.gz     H. sphondylium      SRA
 ```
 
 Repeated `sample_id` rows are aggregated. This supports paired files without
@@ -165,13 +171,8 @@ barplots.
 
 ## Interpreting K
 
-The program does not call score differences the Evanno method. It reports
-model fit and run-to-run convergence separately. For each K, runs are grouped
-by complete-linkage clustering of their label-independent topic-profile
-similarities. `lda.stability_threshold` is the minimum matched-topic cosine
-similarity allowed within a stable run cluster. Only the largest stable cluster
-contributes to consensus means and SDs; all runs remain in the diagnostic
-tables.
+The program reports model fit and run-to-run convergence separately. For each K, runs are grouped by complete-linkage clustering of their label-independent topic-profile similarities. `lda.stability_threshold` is the minimum matched-topic cosine similarity allowed within a stable 
+run cluster. Only the largest stable cluster contributes to consensus means and SDs; all runs remain in the diagnostic tables.
 
 If `lda.selected_k` is set, that value is used for reporting. If it is `null`,
 the program suggests the smallest K within one standard error of the best
@@ -196,7 +197,7 @@ If you use Target Kmer Analysis, please cite the archived software release:
 
 > Tynkevich, Y. O. (2026). *Target Kmer Analysis* (Version 0.1.0)
 > [Computer software]. Zenodo.
-> https://doi.org/
+> https://doi.org/10.5281/zenodo.21779575
 
 Citation metadata are also available through GitHub's
 **Cite this repository** panel and the [`CITATION.cff`](CITATION.cff) file.
