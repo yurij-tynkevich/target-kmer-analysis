@@ -8,7 +8,7 @@ reference FASTA may contain any nucleotide family appropriate to the study.
 
 [![GitHub release](https://img.shields.io/github/v/release/yurij-tynkevich/target-kmer-analysis?display_name=tag)](https://github.com/yurij-tynkevich/target-kmer-analysis/releases/latest)
 [![License: MIT](https://img.shields.io/github/license/yurij-tynkevich/target-kmer-analysis)](https://github.com/yurij-tynkevich/target-kmer-analysis/blob/main/LICENSE)
-[![DOI](https://zenodo.org/badge/1313027608.svg)](https://doi.org/10.5281/zenodo.21625426)
+[![DOI](https://zenodo.org/badge/1313027608.svg)](https://doi.org/10.5281/zenodo.21779575)
 
 
 
